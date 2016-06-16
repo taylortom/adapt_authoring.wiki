@@ -33,7 +33,8 @@ For Developers
 * Introduction
 * Structure
 * Core modules
-- Plugins
+* Plugins
+* The database
 
 ### Writing Plugins
 * Authoring tool plugins
