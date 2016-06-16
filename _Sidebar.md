@@ -1,61 +1,37 @@
-[Sitemap](https://github.com/adaptlearning/adapt_authoring/wiki/Sitemap-Proposal)
+For Users
+---
+### Getting Started
+* Before you start
+* Installation
+* Upgrading the tool
+* FAQ
 
-For End Users
--------------------
-###Getting Started
-* [Installation](Installing-the-Authoring-Tool)  
-* [Upgrading](Upgrading-the-Adapt-Authoring-Tool)
-* [Creating a Course](Creating-a-Course)  
-* [Configuration Settings](Configuration-settings)
-* [Asset Manager](Asset-Manager)
-* [Plug-in Manager](Plugin-Manager)
-* [FAQ](FAQ)
-
-###Plug-ins
-* [Components](https://github.com/adaptlearning/adapt_framework/wiki/Core-Plug-ins-in-the-Adapt-Learning-Framework#components)
-* [Extensions](https://github.com/adaptlearning/adapt_framework/wiki/Core-Plug-ins-in-the-Adapt-Learning-Framework#extensions)
-* [Menu](https://github.com/adaptlearning/adapt_framework/wiki/Core-Plug-ins-in-the-Adapt-Learning-Framework#menus)
-* [Theme](https://github.com/adaptlearning/adapt_framework/wiki/Core-Plug-ins-in-the-Adapt-Learning-Framework#themes)
-
-----------------
+### Using The Tool
+* The dashboard
+* Managing assets
+* Managing plugins
+* User profile
+* Getting help
+* Creating courses
 
 For Developers
---------------
-* [Developer's Install](Developer's-Install)
-* [The Node App](The-Node-App)
-* [Backend Overview](Backend-Overview)
-* [The Frontend](The-Frontend)
-* [The `lib` Folder](the-lib-folder)
-* [Application Module Architecture](Application-Module-Architecture)
-* [Web Security Audit](Web-Security-Audit)  
-* [Properties Schema](Properties-Schema)
+---
+### The Front-end Application
+- Introduction
+- Structure
+- Core modules
 
-###API
-&nbsp;&nbsp;&nbsp;**Core**
-* [Core Events](Core-Events)
-* [Modal](Modal)
-* [Router](Router)
-* [Scaffold](Scaffold)
-* [Sockets](Sockets)
+### The Server Back-end
+* Introduction
+* Structure
+* Core modules
 
-&nbsp;&nbsp;&nbsp;**Submodules**
-* [Asset Manager](Asset-Manager)
-* [Context Menu](Context-Menu)
-* [Global Menu](GlobalMenu)
-* [Location](Location)
-* [Navigation](Navigation)
-* [Notify](Notify)
-* [Plug-in Manager](Plugin-Manager)
-* [Sidebar](Sidebar)
+### Writing Plugins
+* Authoring tool plugins
+* Framework plugins
 
-###Developing Plug-ins
-* [Plug-in Compatibility](Plugin-Compatibility)
-* [Developer's Guide: Components](https://github.com/adaptlearning/adapt_framework/wiki/Developers-guide:-components)
-* [Developer's Guide: Themes](https://github.com/adaptlearning/adapt_framework/wiki/Developers-Guide:-Theme)
-
-----------------
-
-###Resources
+Further Reading
+---
 * [Adapt Community Home](https://community.adaptlearning.org/)
 * [FAQ](FAQ)
 * [Troubleshooting](Troubleshooting)
