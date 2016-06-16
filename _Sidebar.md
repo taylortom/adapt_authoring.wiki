@@ -18,7 +18,7 @@ For Developers
 ---
 ### Getting started
 - Preliminary reading
-- Code standars
+- Code standards
 - Compiling
 - Testing
 - Contributing
