@@ -14,7 +14,7 @@ For Users
 * Managing plugins
 * Creating courses
 * Your user profile
-* Getting help
+* [Getting help](Getting-help)
 
 For Developers
 ---
