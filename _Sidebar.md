@@ -1,7 +1,7 @@
 For Users
 ---
 ### Getting Started
-* Before you start
+* Before you begin
 * Installation
 * Upgrading the tool
 * FAQ
