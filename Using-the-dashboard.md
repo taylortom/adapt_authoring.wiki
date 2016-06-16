@@ -1,3 +1,1 @@
-The first screen you see upon logging into the authoring tool is the dashboard.
-
-This acts as the central gathering place for all of the courses you've built in the tool.
+The first screen you see upon logging into the authoring tool is the dashboard, which acts as the central gathering place for all of the courses you've built, as well as any courses which have been shared on the system.
