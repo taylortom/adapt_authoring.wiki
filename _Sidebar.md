@@ -12,9 +12,8 @@ For Users
 * The dashboard
 * Managing assets
 * Managing plugins
-* User profile
-* Getting help
 * Creating courses
+* Getting help
 
 For Developers
 ---
