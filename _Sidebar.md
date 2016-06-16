@@ -13,6 +13,7 @@ For Users
 * Managing assets
 * Managing plugins
 * Creating courses
+* Your user profile
 * Getting help
 
 For Developers
