@@ -1,9 +1,8 @@
-<a href="https://github.com/adaptlearning/adapt_framework/wiki"><img src="https://github.com/adaptlearning/documentation/blob/master/04_wiki_assets/adapt_framework/adapt-logo_208x200.gif" alt="adapt logo"></a>
+<a href="https://github.com/adaptlearning/adapt_authoring/wiki"><img src="https://github.com/adaptlearning/documentation/blob/master/04_wiki_assets/adapt_framework/adapt-logo_208x200.gif" alt="adapt logo"></a>
 
 For Users
 ---
 ### Getting Started
-* Before you begin
 * [Installation](Installing-the-Authoring-Tool)
 * [Upgrading the tool](Upgrading-the-Adapt-Authoring-Tool)
 * [FAQ](FAQ)
