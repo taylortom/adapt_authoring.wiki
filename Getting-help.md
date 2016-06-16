@@ -1,0 +1,1 @@
+You may have noticed the **Help** button in the top right of the screen. It probably won't surprise you that clicking this will take you to the wiki, but it *may* surprise you to find out that different pages will be opened based on your location in the tool.
