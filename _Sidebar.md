@@ -1,10 +1,13 @@
+<a href="https://github.com/adaptlearning/adapt_framework/wiki"><img src="https://github.com/adaptlearning/documentation/blob/master/04_wiki_assets/adapt_framework/adapt-logo_208x200.gif" alt="adapt logo"></a>
+
 For Users
 ---
 ### Getting Started
 * Before you begin
-* Installation
-* Upgrading the tool
-* FAQ
+* [Installation](Installing-the-Authoring-Tool)
+* [Upgrading the tool](Upgrading-the-Adapt-Authoring-Tool)
+* [FAQ](FAQ)
+* [Troubleshooting](Troubleshooting)
 
 ### Using The Tool
 * The dashboard
@@ -18,7 +21,7 @@ For Developers
 ---
 ### Getting started
 - Preliminary reading
-- Code standards
+- [Code style-guide](https://github.com/adaptlearning/documentation/blob/master/01_cross_workstream/style_guide.md)
 - Compiling
 - Testing
 - Contributing
@@ -43,8 +46,6 @@ For Developers
 Further Reading
 ---
 * [Adapt Community Home](https://community.adaptlearning.org/)
-* [FAQ](FAQ)
-* [Troubleshooting](Troubleshooting)
 * [Just Enough Command Line for Installing](Just-Enough-Command-Line-for-Installing)
 * [Installing FFmpeg](Installing-FFmpeg) 
 * [Upgrading to v0.1.0](Upgrade-to-v0.1.0)
