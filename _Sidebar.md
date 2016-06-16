@@ -1,3 +1,5 @@
+[Sitemap](https://github.com/adaptlearning/adapt_authoring/wiki/Sitemap-Proposal)
+
 For End Users
 -------------------
 ###Getting Started
