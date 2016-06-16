@@ -20,11 +20,13 @@ For Developers
 - Introduction
 - Structure
 - Core modules
+- Plugins
 
 ### The Server Back-end
 * Introduction
 * Structure
 * Core modules
+- Plugins
 
 ### Writing Plugins
 * Authoring tool plugins
