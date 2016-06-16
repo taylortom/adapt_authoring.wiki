@@ -9,7 +9,7 @@ For Users
 * [Troubleshooting](Troubleshooting)
 
 ### Using The Tool
-* The dashboard
+* [The dashboard](Using-the-dashboard)
 * Managing assets
 * Managing plugins
 * Creating courses
