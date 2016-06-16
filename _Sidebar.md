@@ -16,6 +16,13 @@ For Users
 
 For Developers
 ---
+# Getting started
+- Preliminary reading
+- Code standars
+- Compiling
+- Testing
+- Contributing
+
 ### The Front-end Application
 - Introduction
 - Structure
