@@ -16,7 +16,7 @@ For Users
 
 For Developers
 ---
-# Getting started
+### Getting started
 - Preliminary reading
 - Code standars
 - Compiling
