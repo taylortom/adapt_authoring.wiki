@@ -26,7 +26,7 @@ This is probably the single most important thing to note; as with products like 
 #### You're stuck with Adapt
 This is a no-brainer, but the Authoring tool *only* works with the Adapt framework, so if you're not interested in Adapt (?!) then this isn't the tool for you. Don't think of this as a negative though, you're in safe hands with us; we're an [award-winning project!](https://www.adaptlearning.org/index.php/about/)
 
-## The Adapt Project 
+# The Adapt Project 
 If you're new to the project and want to learn more about our past, present and future, our [community site](https://www.adaptlearning.org/) is a very good place to start. For discussion about the Open Source project as a whole you should visit the [Adapt Community forums](https://community.adaptlearning.org/). We have a very active user-base here who contribute to the conversation daily!
 
 We also publish some documentation here on github. Important documents will be linked to from this wiki, the Authoring Tool wiki and the community site, however you may find some useful stuff by exploring the repository.
