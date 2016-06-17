@@ -20,10 +20,12 @@ For Developers
 ---
 ### Getting started
 - Preliminary reading
-- [Code style-guide](https://github.com/adaptlearning/documentation/blob/master/01_cross_workstream/style_guide.md)
 - [Installation for Devs](Developer's-Install)
 - Compiling and Testing
 - Contributing
+- [Code style-guide](https://github.com/adaptlearning/documentation/blob/master/01_cross_workstream/style_guide.md)
+- [Git flow](https://github.com/adaptlearning/adapt_framework/wiki/Git-flow)
+- [Peer code review](https://github.com/adaptlearning/adapt_framework/wiki/Peer-Code-Review)
 
 ### The Front-end Application
 - Introduction
