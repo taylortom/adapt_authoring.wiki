@@ -29,13 +29,13 @@ For Developers
 
 ### System Overview
 
-#### Front-end
+##### Front-end
 - Introduction
 - Structure
 - Core modules
 - Plugins
 
-#### Back-end
+##### Back-end
 * Introduction
 * Structure
 * Core modules
