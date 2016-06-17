@@ -21,6 +21,7 @@ For Developers
 ### Getting started
 - Preliminary reading
 - [Code style-guide](https://github.com/adaptlearning/documentation/blob/master/01_cross_workstream/style_guide.md)
+- [Installation for Devs](Developer's-Install)
 - Compiling and Testing
 - Contributing
 
