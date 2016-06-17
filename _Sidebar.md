@@ -27,13 +27,15 @@ For Developers
 - [Git flow](https://github.com/adaptlearning/adapt_framework/wiki/Git-flow)
 - [Peer code review](https://github.com/adaptlearning/adapt_framework/wiki/Peer-Code-Review)
 
-### The Front-end Application
+### System Overview
+
+#### The Front-end Application
 - Introduction
 - Structure
 - Core modules
 - Plugins
 
-### The Server Back-end
+#### The Server Back-end
 * Introduction
 * Structure
 * Core modules
