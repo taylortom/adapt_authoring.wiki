@@ -18,7 +18,7 @@ For Users
 
 For Developers
 ---
-### Overview
+### Fundamentals
 - Preliminary reading
 - [Installation for Devs](Developer's-Install)
 - Compiling and Testing
