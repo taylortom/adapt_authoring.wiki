@@ -16,7 +16,7 @@ The fey features include:
 
 ## Who should use it?
 
-EVERYBODY... well, almost.
+EVERYBODY... well, almost everybody.
 
 While we've spent a lot of time designing and building a tool which is accessible for all, no matter of technical background, we appreciate that it's not for everyone. Before you try installing the tool, be aware of the following:
 
