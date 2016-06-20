@@ -19,7 +19,7 @@ For Users
 For Developers
 ---
 ### Fundamentals
-- Preliminary reading
+- [Preliminary reading](Preliminary-reading-for-developers)
 - [Installation for Devs](Developer's-Install)
 - Compiling and Testing
 - Contributing
