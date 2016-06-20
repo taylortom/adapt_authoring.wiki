@@ -27,7 +27,7 @@ Unlike the front-end, we don't optimise the server-side code. *However*, we have
 | Name | Description | Command |
 | ---- | -------------- | ------- |
 | JSCS | Checks your JavaScript code for style and formatting issues (in accordance with the project's code style guide). | `grunt jscs` |
-| JS Hint | Helps to detect errors and potential problems in your JavaScript code. | `grunt jshint`<br/> *Optional: build specific parts of the application with*<br>`grunt jshint:frontend` and `grunt jshint:backend`|
+| JS Hint | Helps to detect errors and potential problems in your JavaScript code. | `grunt jshint`<br/> *Only rebuild specific parts with*<br>`grunt jshint:frontend` and `grunt jshint:backend`|
 
 ## Testing
 
