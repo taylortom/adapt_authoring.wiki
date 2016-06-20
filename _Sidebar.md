@@ -22,7 +22,7 @@ For Developers
 - [Preliminary reading](Preliminary-reading-for-developers)
 - [Installation for Devs](Developer's-Install)
 - Compiling and Testing
-- Contributing
+- [Contributing](https://github.com/adaptlearning/adapt_framework/wiki/Contributing-to-the-Adapt-Project)
 - [Code style-guide](https://github.com/adaptlearning/documentation/blob/master/01_cross_workstream/style_guide.md)
 - [Git flow](https://github.com/adaptlearning/adapt_framework/wiki/Git-flow)
 - [Peer code review](https://github.com/adaptlearning/adapt_framework/wiki/Peer-Code-Review)
