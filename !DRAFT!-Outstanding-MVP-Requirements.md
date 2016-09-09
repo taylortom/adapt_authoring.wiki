@@ -61,3 +61,5 @@
   * More control over rendering (order, excludes, which pages options appear on)
   * More logical grouping of form elements
 - General sorting out, removal of redundancy
+
+# Kineo MVP
