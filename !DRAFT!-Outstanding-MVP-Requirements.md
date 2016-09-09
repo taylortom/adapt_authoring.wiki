@@ -1,3 +1,6 @@
+- [MVP requirements](#mvp-requirements)
+- [Kineo MVP](#kineo-mvp)
+
 # MVP requirements
 
 ## User management
