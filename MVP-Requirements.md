@@ -1,10 +1,8 @@
-See below for the full list of requirements (including the *should*s and *could*s).
-
-# Mandatory requirements
+List of requirements copied verbatim from the original mind-map. Strike-through represents implemented requirements/those no longer applicable.
 
 ### Super Administrator
 - ~~SPR-TEN-001: Able to CRUD tenancies~~
-- SPR-API-001: Able to enable/disable APIs / API plug-ins
+- ~~SPR-API-001: Able to enable/disable APIs / API plug-ins~~
 - ~~SPR-API-002: Able to add new plug-in webservice APIs required for LP catalogue, third party integration~~
 - ~~SPR-API-003: Able to remove added plug-in webservice APIs~~
 - ~~SPR-QUO-005: Able to run usage reports on quote usage for tenancies~~
@@ -13,15 +11,15 @@ See below for the full list of requirements (including the *should*s and *could*
 - ~~SPR-POL-003: Able to define system role creation options for tenancies~~
 
 ### All users
-- ALL-LGN-003: Able to reset my password securely
+- ~~ALL-LGN-003: Able to reset my password securely~~
 - ALL-PRO-001: Able to set and change my personal details
-  - Name
+  - ~~Name~~
   - e-mail
 - ~~ALL-COL-001: Able to invite collaborators to projects I own (or have sufficient permissions to)~~
 - Fine grained permissions + giving users the ability to control that we consider this applies to system accounts
 - ~~ALL-COL-002: Able to see all collaborators on a course/project~~
 - ~~ALL-COL-003: Able to remove collaborators from a project I own (or have sufficient permissions to)~~
-- ALL-COL-009: Able to share guest access (for non-system users) for review on projects I own (or have sufficient permissions to)
+- ~~ALL-COL-009: Able to share guest access (for non-system users) for review on projects I own (or have sufficient permissions to)~~
 - ALL-COL-011: Able to link directly to a specific component within a course
 
 ### Tenancy Admininstrator
@@ -30,7 +28,7 @@ See below for the full list of requirements (including the *should*s and *could*
 - ADM-TEN-005: Able to CRUD users within the tenancy
 - ADM-TEN-006: Able to view system logs (users actions) within the scope of a tenancy
 - ADM-TEN-007: Able to manage course/project ownership
-- ADM-TEN-019: Able to turn guest user access to the tenancy on/off (also applies to super admin)
+- ~~ADM-TEN-019: Able to turn guest user access to the tenancy on/off (also applies to super admin)~~
 - ADM-TEN-024: Able to set the password policy
 
 ### Content Creator
@@ -49,20 +47,20 @@ See below for the full list of requirements (including the *should*s and *could*
 - ~~CCR-LF-013: Able to insert a transparent placeholder which allows learners to see the background graphic **TT:** blank component??~~
 
 #### Asset management
-- CCR-AMGMT-016: Able to upload themes
-- CCR-AMGMT-017: Able to change (re-upload) themes
+- ~~CCR-AMGMT-016: Able to upload themes~~
+- ~~CCR-AMGMT-017: Able to change (re-upload) themes~~
 - CCR-AMGMT-019: Able to delete themes
 
 #### Navigation
-- CCR-MEN-001: Able to choose a generic menu from a range of options (excludes multiple standard options)
-- CCR-MEN-003: Able to upload a custom menu
+- ~~CCR-MEN-001: Able to choose a generic menu from a range of options (excludes multiple standard options)~~
+- ~~CCR-MEN-003: Able to upload a custom menu~~
 
 #### Data entry / editing
-- CCR-WOW-001: Able to build content quickly without advanced technical expertise
-- CCR-WOW-020: Able to immediately preview my changes via providing a link on the server *on multiple devices*
+- ~~CCR-WOW-001: Able to build content quickly without advanced technical expertise~~
+- ~~CCR-WOW-020: Able to immediately preview my changes via providing a link on the server *on multiple devices*~~
 
 #### Learner support
-- CCR-LSUP-001: Able to add/remove file resources (not in Framework 1.0 release)
+- ~~CCR-LSUP-001: Able to add/remove file resources (not in Framework 1.0 release)~~
 
 #### Overrides
 - ~~CCR-OVR-001: Able to add a ZIP archive, which will be extracted as part of the publishing process and override core Adapt code files~~
@@ -71,7 +69,7 @@ See below for the full list of requirements (including the *should*s and *could*
 ### Developer
 - ~~AUTH-DEV-001: Able to upload files to override core code (similar to: CCR-OVR-001 + 002)~~
 - ~~AUTH-DEV-002: Able to test the effect of overrides in preview~~
-- AUTH-DEV-003: Able to turn debugging of the authoring tool on / off
+- ~~AUTH-DEV-003: Able to turn debugging of the authoring tool on / off~~
 
 ### Guest User
 - AUTH-GST-001: Able to enter the system without having to create a system account
